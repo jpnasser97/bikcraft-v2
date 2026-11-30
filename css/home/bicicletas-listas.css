@@ -1,0 +1,47 @@
+.bicicletas-lista {
+  padding: 60px 0px;
+}
+
+.bicicletas-lista h2 {
+  box-sizing: border-box;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0px 20px;
+  margin-bottom: 40px;
+}
+
+.bicicletas-lista ul {
+  display: flex;
+  gap: 40px;
+  box-sizing: border-box;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0px 20px;
+}
+
+.bicicletas-lista li a {
+  display: block;
+}
+
+.bicicletas-lista li img {
+  margin-bottom: 16px;
+}
+
+.bicicletas-lista li h3 {
+  display: flex;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.bicicletas-lista li h3::before {
+  content: "";
+  display: inline-block;
+  width: 12px;
+  height: 8px;
+  background-color: var(--destaque-1);
+  margin-right: 8px;
+}
+
+.bicicletas-lista li span {
+  margin-left: 20px;
+}
