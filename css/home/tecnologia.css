@@ -1,0 +1,57 @@
+.tecnologia-bg {
+  background-color: var(--neutro-12);
+  box-shadow:
+    inset 0px 80px var(--neutro-0),
+    inset 0px -80px var(--neutro-0);
+}
+
+.tecnologia {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+}
+
+.tecnologia-desc {
+  padding-top: 160px;
+  padding-bottom: 160px;
+}
+
+.tecnologia-desc > span {
+  display: inline-block;
+  margin-bottom: 20px;
+}
+
+.tecnologia-desc > h2 {
+  margin-bottom: 32px;
+}
+
+.tecnologia-desc > p {
+  margin-bottom: 20px;
+}
+
+.tecnologia-desc > a {
+  display: inline-block;
+  margin-bottom: 80px;
+}
+
+.tecnologia-vantagens {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+}
+
+.tecnologia-vantagens > div > img {
+  width: 24px;
+  margin-bottom: 8px;
+}
+
+.tecnologia-vantagens > div > h3 {
+  margin-bottom: 8px;
+}
+
+.tecnologia-imagem > img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: left;
+}
