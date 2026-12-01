@@ -1,5 +1,5 @@
 .header-bg {
-  background-color: black;
+  background-color: var(--neutro-12);
 }
 
 .header {
@@ -18,9 +18,8 @@
 }
 
 .header-menu a {
-  color: #ffffff;
+  color: var(--neutro-0);
   padding: 16px 0px;
-  font-size: 18px;
   position: relative;
   display: inline-block;
 }
