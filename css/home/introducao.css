@@ -1,6 +1,6 @@
 .intro-bg {
-  background-color: black;
-  box-shadow: inset 0px -120px #ffffff;
+  background-color: var(--neutro-12);
+  box-shadow: inset 0px -120px var(--neutro-0);
 }
 
 .intro {
@@ -19,20 +19,10 @@
 }
 
 .intro-desc h1 {
-  color: #ffffff;
-  font-size: 64px;
-  line-height: 1.125;
   margin-bottom: 32px;
 }
 
-.intro-desc span {
-  color: #ffbb00;
-}
-
 .intro-desc p {
-  color: #b2b2b2;
-  font-size: 24px;
-  line-height: 1.5;
   margin-bottom: 20px;
 }
 
