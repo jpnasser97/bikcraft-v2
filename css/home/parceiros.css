@@ -1,0 +1,35 @@
+.parceiros {
+  padding-top: 80px;
+  padding-bottom: 80px;
+}
+
+.parceiros h2 {
+  margin-bottom: 40px;
+}
+
+.parceiros ul {
+  max-width: 1400px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  margin: 0 auto;
+  padding: 0px 20px;
+}
+
+.parceiros li {
+  padding: 32px;
+  display: flex;
+  border-left: 2px solid var(--neutro-2);
+}
+
+.parceiros img {
+  margin: auto;
+}
+
+.parceiros li:first-child,
+.parceiros li:nth-child(5) {
+  border-left: none;
+}
+
+.parceiros li:nth-child(n + 5) {
+  border-top: 2px solid var(--neutro-2);
+}
