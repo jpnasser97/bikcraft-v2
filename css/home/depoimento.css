@@ -1,0 +1,44 @@
+.depoimento {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background-color: var(--destaque-1);
+}
+
+.depoimento img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.depoimento-desc {
+  padding: 40px 40px 80px 80px;
+  align-self: end;
+}
+
+.depoimento-desc p {
+  font-family: "Merriweather", serif;
+  font-style: italic;
+  font-weight: 900;
+  font-size: clamp(2rem, 3vw, 2.5rem);
+  line-height: 1.35;
+  max-width: 32ch;
+  margin-bottom: 32px;
+  position: relative;
+}
+
+.depoimento-desc p::before,
+.depoimento-desc p::after {
+  position: absolute;
+  font-size: 5rem;
+  color: var(--destaque-2);
+}
+
+.depoimento-desc p::before {
+  content: "“";
+  left: -50px;
+  top: -20px;
+}
+
+.depoimento-desc p::after {
+  content: "”";
+}
