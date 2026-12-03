@@ -13,10 +13,20 @@
   background: linear-gradient(#ffbf00, #f2a50c);
   text-transform: uppercase;
   border-radius: 4px;
+  max-width: max-content;
 }
 
 .btn:hover {
   background: linear-gradient(#f2a50c, #e59317);
+}
+
+.btn.secundario {
+  background: var(--neutro-10);
+  color: var(--neutro-0);
+}
+
+.btn.secundario:hover {
+  background: var(--neutro-9);
 }
 
 .link {
