@@ -1,0 +1,68 @@
+.bicicleta-bg:nth-child(odd) {
+  background: linear-gradient(
+    to right,
+    var(--neutro-0) 30%,
+    var(--neutro-11) 30%
+  );
+}
+
+.bicicleta {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: center;
+  padding-top: 60px;
+  padding-bottom: 60px;
+}
+
+.bicicleta-imagem {
+  position: relative;
+}
+
+.bicicleta-imagem span {
+  padding: 8px 16px 8px 8px;
+  background-color: black;
+  display: inline-block;
+  border-radius: 4px 0 0 4px;
+  position: absolute;
+  top: 20px;
+  right: 0;
+}
+
+.bicicleta-conteudo {
+  display: grid;
+  grid-template-columns: 1fr auto;
+}
+
+.bicicleta-conteudo h2 {
+  grid-column: 1/-1;
+  margin-bottom: 20px;
+}
+
+.bicicleta-conteudo h2::before {
+  content: "";
+  display: block;
+  width: 12px;
+  height: 8px;
+  background-color: var(--destaque-1);
+}
+
+.bicicleta-conteudo p {
+  grid-column: 1/-1;
+  margin-bottom: 32px;
+  width: 45ch;
+}
+
+.bicicleta-conteudo li {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.bicicleta-conteudo li + li {
+  margin-top: 8px;
+}
+
+.bicicleta-conteudo a {
+  place-self: end;
+}
