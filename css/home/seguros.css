@@ -5,7 +5,7 @@
 .seguros {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 40px;
+  gap: 0px 40px;
   align-items: center;
   padding-top: 80px;
   padding-bottom: 80px;
