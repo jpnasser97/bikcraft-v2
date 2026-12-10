@@ -50,3 +50,9 @@
 .link:hover {
   color: var(--neutro-0);
 }
+
+.titulo-bg {
+  background-color: var(--neutro-11);
+  padding-top: 60px;
+  padding-bottom: 60px;
+}
