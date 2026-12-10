@@ -1,0 +1,17 @@
+.termos {
+  padding-top: 120px;
+  padding-bottom: 120px;
+}
+
+.termos h2 {
+  margin-bottom: 24px;
+}
+
+.termos p + h2 {
+  margin-top: 40px;
+}
+
+.termos p {
+  margin-bottom: 20px;
+  max-width: 78ch;
+}
