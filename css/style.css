@@ -17,5 +17,9 @@
 /* Bicicletas */
 @import url(./bicicletas/bicicletas.css);
 
+/* Seguros */
+@import url(./seguros/vantagens.css);
+@import url(./seguros/perguntas.css);
+
 /* Termos */
 @import url(./termos/termos.css);
