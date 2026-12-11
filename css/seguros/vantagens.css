@@ -1,0 +1,26 @@
+.vantagens-bg {
+  background: var(--neutro-12);
+}
+
+.vantagens {
+  padding-top: 60px;
+  padding-bottom: 60px;
+}
+
+.vantagens h2 {
+  margin-bottom: 80px;
+}
+
+.vantagens-lista {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+}
+
+.vantagens-lista img {
+  margin-bottom: 8px;
+}
+
+.vantagens-lista h3 {
+  margin-bottom: 8px;
+}
