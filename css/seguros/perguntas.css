@@ -1,0 +1,36 @@
+.perguntas {
+  padding-top: 60px;
+  padding-bottom: 60px;
+}
+
+.perguntas h2 {
+  margin-bottom: 80px;
+}
+
+.perguntas dt {
+  margin-bottom: 16px;
+  display: flex;
+  align-items: center;
+}
+
+.perguntas dt::before {
+  content: "";
+  display: inline-block;
+  width: 12px;
+  height: 8px;
+  background-color: var(--destaque-1);
+  margin-right: 8px;
+}
+
+.perguntas dd {
+  margin-left: 20px;
+}
+
+.perguntas dl > div {
+  padding: 20px;
+}
+
+.perguntas dl > div:nth-child(odd) {
+  background-color: var(--neutro-1);
+  border-radius: 4px;
+}
