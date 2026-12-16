@@ -1,0 +1,88 @@
+.bicicleta-interna {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: start;
+}
+
+.foto-bicicleta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.foto-bicicleta img {
+  flex: 1;
+  min-width: 200px;
+}
+
+.foto-bicicleta img:first-child {
+  min-width: 100%;
+}
+
+.descricao-bicicleta {
+  margin-bottom: 32px;
+}
+
+.comprar {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  justify-items: start;
+  align-items: center;
+  margin-bottom: 40px;
+}
+
+.comprar span {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 4px 8px;
+  background-color: var(--neutro-12);
+  border-radius: 4px;
+}
+
+.comprar span + span {
+  margin-top: 8px;
+}
+
+.bicicleta-interna h2 {
+  margin-bottom: 12px;
+}
+
+.info-bicicleta {
+  background-color: var(--neutro-12);
+  padding: 32px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+  border-radius: 4px;
+  margin-bottom: 40px;
+}
+
+.info-item {
+  display: grid;
+  gap: 8px;
+}
+
+.ficha-tecnica {
+  background-color: var(--neutro-12);
+  padding: 32px;
+  border-radius: 4px;
+}
+
+.ficha-tecnica li {
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 2px solid var(--neutro-11);
+  padding: 6px 0px;
+}
+
+.ficha-tecnica li:first-child {
+  padding-top: 0px;
+}
+
+.ficha-tecnica li:last-child {
+  border-bottom: none;
+  padding-bottom: 0px;
+}
