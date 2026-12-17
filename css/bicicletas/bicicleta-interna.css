@@ -86,3 +86,25 @@
   border-bottom: none;
   padding-bottom: 0px;
 }
+
+.seguros-interno-bg {
+  background-color: var(--neutro-11);
+  box-shadow:
+    inset 0px 80px var(--neutro-0),
+    inset 0px -80px var(--neutro-12);
+}
+
+.seguros-interno {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: center;
+}
+
+.seguros-interno-desc > h2 {
+  margin-bottom: 32px;
+}
+
+.seguros-interno-desc > p {
+  margin-bottom: 20px;
+}
