@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Termos e Condições | BikCraft</title>
+  <meta name="description" content="Bicicletas elétricas de alta precisão e qualidade,  feitas sob medida para o cliente. Explore o mundo na sua velocidade com a Bikcraft.">
+  <link rel="stylesheet" href="./css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Roboto:wght@400;500&family=Merriweather:ital,opsz,wght@1,18..144,900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <header class="header-bg">
+    <div class="header container">
+      <a href="./"><img src="./img/bikcraft.svg" alt="Logo Bikcraft"></a>
+      <nav aria-label="primária">
+        <ul class="header-menu">
+          <li><a class="font-1-m" href="./bicicletas.html">Bicicletas</a></li>
+          <li><a class="font-1-m" href="./seguros.html">Seguros</a></li>
+          <li><a class="font-1-m" href="./contato.html">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <div class="titulo-bg">
+      <div class="titulo container">
+        <span class="font-2-l-b neutro-5">COTAÇÕES NO SEU EMAIL</span>
+        <h1 class="font-1-xxl neutro-0">solicite um orçamento<span class="destaque-1">.</span></h1>
+      </div>
+    </div>
+
+    <section class="contato-bg" aria-label="Contato loja">
+      <div class="container orcamento">
+        <div class="opcao-orcamento">
+          <h2 class="font-1-m neutro-5">bikcraft ou seguro?</h2>
+          <form action="" class="tipo-orcamento">
+            <div class="opcao-escolhida font-1-s neutro-11">
+              <input type="radio" id="bikcraft-orcamento" name="tipo-orcamento" value="bikcraft">
+              <label for="bikcraft-orcamento">Bikcraft</label>
+            </div>
+            <div class="opcao-escolhida font-1-s neutro-11">
+              <input type="radio" id="seguro-orcamento" name="tipo-orcamento" value="seguro">
+              <label for="seguro-orcamento">Seguro</label>
+            </div>
+          </form>
+          <h2 class="font-1-m neutro-5">Escolha a sua:</h2>
+          <form action="" class="item-orcamento">
+            <div class="item-escolhido font-1-s neutro-4">
+              <input type="radio" id="nimbus-orcamento" name="item-orcamento" value="nimbus">
+              <label for="nimbus-orcamento">Nimbus Stark</label>
+            </div>
+            <div class="item-escolhido font-1-s neutro-4">
+              <input type="radio" id="magic-orcamento" name="item-orcamento" value="magic">
+              <label for="magic-orcamento">Magic Might</label>
+            </div>
+            <div class="item-escolhido font-1-s neutro-4">
+              <input type="radio" id="nebula-cosmic" name="item-orcamento" value="nebula">
+              <label for="nebula-cosmic">Nebula Cosmic</label>
+            </div>
+          </form>
+        </div>
+        <div class="form">
+          <div>
+            <form action="">
+              <h2 class="font-1-xs neutro-9">Dados Pessoais</h2>
+              <div>
+                <label class="font-1-s neutro-11" for="nome">Nome</label>
+                <input type="text" name="nome" id="nome">
+              </div>
+              <div>
+                <label class="font-1-s neutro-11" for="sobrenome">Sobrenome</label>
+                <input type="text" name="sobrenome" id="sobrenome">
+              </div>
+              <div class="form-completo">
+                <label class="font-1-s neutro-11" for="cpf">CPF</label>
+                <input type="text" name="cpf" id="cpf" placeholder="000.000.000-00">
+              </div>
+              <div class="form-completo">
+                <label class="font-1-s neutro-11" for="cpf">Email</label>
+                <input type="email" name="email" id="email">
+              </div>
+            </form>
+          </div>
+          <div>
+            <form action="">
+              <h2 class="font-1-xs neutro-9">Entrega</h2>
+              <div>
+                <label class="font-1-s neutro-11" for="nome">CEP</label>
+                <input type="text" name="nome" id="nome">
+              </div>
+              <div>
+                <label class="font-1-s neutro-11" for="sobrenome">Número</label>
+                <input type="text" name="sobrenome" id="sobrenome">
+              </div>
+              <div>
+                <label class="font-1-s neutro-11" for="cpf">Logradouro</label>
+                <input type="text" name="cpf" id="cpf" placeholder="Rua, avenida...">
+              </div>
+              <div>
+                <label class="font-1-s neutro-11" for="cpf">Bairro</label>
+                <input type="text" name="email" id="email">
+              </div>
+              <div>
+                <label class="font-1-s neutro-11" for="cpf">Cidade</label>
+                <input type="text" name="email" id="email">
+              </div>
+              <div>
+                <label class="font-1-s neutro-11" for="estado">Estado:</label>
+                <select name="estado" id="estado">
+                  <option value="SP">São Paulo</option>
+                  <option value="RJ">Rio de Janeiro</option>
+                  <option value="MG">Minas Gerais</option>
+                </select>
+              </div>
+              <label class="font-1-s neutro-11 form-completo">
+                <input type="checkbox" name="termos" required>Li e aceito os <u>termos e condições</u>.
+              </label>
+              <button class="btn font-1-m-b destaque-5 form-completo">Solicitar orçamento</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer-bg">
+    <div class="footer container">
+      <img src="./img/bikcraft.svg" alt="">
+      <div class="footer-contato">
+        <h3 class="font-2-l neutro-0">CONTATO</h3>
+        <ul class="font-2-m neutro-5">
+          <li><a href="tel:+55219999-9999">+55 21 9999-9999</a></li>
+          <li><a href="mailto:contato@bikcraft.com">contato@bikcraft.com</a></li>
+          <li>Rua Ali Perto, 42 - Botafogo</li>
+          <li>Rio de Janeiro - RJ</li>
+        </ul>
+        <div class="footer-redes">
+          <a href="."><img src="./img/redes/facebook.svg" alt="Facebook"></a>
+          <a href="."><img src="./img/redes/instagram.svg" alt="Instagram.svg"></a>
+          <a href="."><img src="./img/redes/youtube.svg" alt="Youtube.svg"></a>
+        </div>
+      </div>
+      <div class="footer-informacoes">
+        <h3 class="font-2-l neutro-0">INFORMAÇÕES</h3>
+        <nav>
+          <ul class="font-2-m neutro-5">
+            <li><a href="./bicicletas.html">Bicicletas</a></li>
+            <li><a href="./seguros.html">Seguros</a></li>
+            <li><a href="./contato.html">Contato</a></li>
+            <li><a href="./termos.html">Termos e Condições</a></li>
+          </ul>
+        </nav>
+      </div>
+      <p class="font-2-m neutro-5">Bikcraft © Alguns direitos reservados.</p>
+    </div>
+  </footer>
+</body>
+
+</html>
